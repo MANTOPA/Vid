@@ -1,26 +1,26 @@
 <!DOCTYPE html>
-<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <title>Video Pembelajaran TKJ</title>
+  <title>Video html</title>
 </head>
 <body>
 
   <video controls width="640">
-    <source src="video/video.mp4" type="video/mp4">
+    <source src="video.mp4" type="video/mp4">
   </video>
 
-  <h2>Animasi Dekoratif</h2>
-  <p>Video ini berjalan otomatis tanpa suara dan berulang sebagai hiasan.</p>
+  <h2>Animasi Loop</h2>
+  <p>Video ini diputar terus menerus</p>
   <video autoplay muted loop playsinline poster="img/sampul.jpg" width="640" height="360">
-    <source src="video/video.mp4" type="video/mp4">
+    <source src="video.mp4" type="video/mp4">
   </video>
 
+  <p>video YouTube </p>
   <iframe width="560" height="315" src="https://www.youtube.com/embed/R6_q0MwImTE" allowfullscreen></iframe>
-
+  
+  <p>video dengan subtitle</p>
   <video controls width="640">
-    <source src="video/video.mp4" type="video/mp4">
-    <track src="subtitle/subtitle-id.vtt" kind="subtitles" srclang="id" label="Indonesia" default>
+    <source src="video.mp4" type="video/mp4">
+    <track src="subtitle-id.vtt" kind="subtitles" srclang="id" label="Indonesia" default>
   </video>
 
 </body>
